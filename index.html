@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin & Win - Money Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💰 SPIN & WIN</h1>
+    <p>Zavrti točak, rizikuj i osvoji novac!</p>
+</header>
+
+<main>
+
+    <div class="balance-box">
+        <p>TVOJ BALANS</p>
+        <h2 id="balance">1.000 RSD</h2>
+        <p>Cena jednog spina: 250 RSD</p>
+    </div>
+
+    <div class="wheel-container">
+        <div class="pointer">▼</div>
+    
+        <div class="wheel" id="wheel">
+            <div class="wheel-labels" id="labels"></div>
+        </div>
+    </div>
+
+    <button id="spinButton" onclick="spinWheel()">
+        🎯 ZAVRTI TOČAK
+    </button>
+
+    <p id="message">Srećno! Pokušaj da osvojiš novac!</p>
+
+    <div class="result" id="result">
+        <h2 id="resultTitle">REZULTAT</h2>
+        <p id="prize"></p>
+    </div>
+
+    <div class="history">
+        <h2>📜 Istorija spinova</h2>
+        <ul id="historyList"></ul>
+    </div>
+
+</main>
+
+<footer>
+    <p>Spin & Win | Virtuelna igra sa novcem</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
